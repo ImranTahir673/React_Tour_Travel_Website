@@ -1,10 +1,16 @@
 import React from 'react';
 
+export interface ButtonProps {
+  text: string;
+  variant?: 'primary' | 'outline' | 'accent';
+  onClick?: () => void;
+  type?: 'button' | 'submit' | 'reset';
+}
+
 /**
  * Button - A reusable button component with multiple style variants.
- * Props: text, variant ('primary' | 'outline' | 'accent'), onClick, type
  */
-function Button({ text, variant = 'primary', onClick, type = 'button' }) {
+const Button: React.FC<ButtonProps> = ({ text, variant = 'primary', onClick, type = 'button' }) => {
   return (
     <button
       className={`btn btn-${variant}`}
@@ -14,6 +20,6 @@ function Button({ text, variant = 'primary', onClick, type = 'button' }) {
       {text}
     </button>
   );
-}
+};
 
 export default Button;

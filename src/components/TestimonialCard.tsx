@@ -1,10 +1,23 @@
 import React from 'react';
 
+export interface TestimonialCardProps {
+  name: string;
+  role: string;
+  initials: string;
+  rating: number;
+  quote: string;
+}
+
 /**
  * TestimonialCard - A reusable card displaying a customer testimonial.
- * Props: name, role, initials, rating, quote
  */
-function TestimonialCard({ name, role, initials, rating, quote }) {
+const TestimonialCard: React.FC<TestimonialCardProps> = ({
+  name,
+  role,
+  initials,
+  rating,
+  quote
+}) => {
   return (
     <div className="testimonial-card">
       <div className="testimonial-stars">
@@ -12,7 +25,7 @@ function TestimonialCard({ name, role, initials, rating, quote }) {
           <span key={i}>⭐</span>
         ))}
       </div>
-      <blockquote>"{quote}"</blockquote>
+      <blockquote >"{quote}"</blockquote>
       <div className="testimonial-author">
         <div className="testimonial-avatar">{initials}</div>
         <div className="testimonial-author-info">
@@ -22,6 +35,6 @@ function TestimonialCard({ name, role, initials, rating, quote }) {
       </div>
     </div>
   );
-}
+};
 
 export default TestimonialCard;

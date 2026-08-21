@@ -1,10 +1,16 @@
 import React from 'react';
+import { ServiceItem } from '../types';
+
+export interface ServiceCardProps {
+  icon: string;
+  title: string;
+  description: string;
+}
 
 /**
  * ServiceCard - A reusable card displaying a service offering.
- * Props: icon, title, description
  */
-function ServiceCard({ icon, title, description }) {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, title, description }) => {
   return (
     <div className="service-card">
       <div className="service-icon">{icon}</div>
@@ -12,6 +18,6 @@ function ServiceCard({ icon, title, description }) {
       <p>{description}</p>
     </div>
   );
-}
+};
 
 export default ServiceCard;

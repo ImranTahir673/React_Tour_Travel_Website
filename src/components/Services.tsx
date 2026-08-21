@@ -1,13 +1,17 @@
 import React from 'react';
 import SectionTitle from './SectionTitle';
 import ServiceCard from './ServiceCard';
+import { ServiceItem } from '../types';
+
+export interface ServicesProps {
+  services: ServiceItem[];
+}
 
 /**
  * Services - Section displaying all service offerings.
- * Props: services (array of service objects)
  * Demonstrates prop drilling: App -> Services -> ServiceCard
  */
-function Services({ services }) {
+const Services: React.FC<ServicesProps> = ({ services }) => {
   return (
     <section className="services" id="services">
       <div className="container">
@@ -29,6 +33,6 @@ function Services({ services }) {
       </div>
     </section>
   );
-}
+};
 
 export default Services;

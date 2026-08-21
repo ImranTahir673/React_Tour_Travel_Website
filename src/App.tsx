@@ -10,9 +10,9 @@ import { services, destinations, testimonials } from './data/data';
 
 /**
  * App - Root component that composes all sections of the travel website.
- * Data is imported here and drilled down to child components as props.
+ * Data is imported here and drilled down to child components as typed props.
  */
-function App() {
+const App: React.FC = () => {
   return (
     <>
       <Navbar />
@@ -24,6 +24,6 @@ function App() {
       <Footer />
     </>
   );
-}
+};
 
 export default App;

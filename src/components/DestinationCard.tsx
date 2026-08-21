@@ -1,10 +1,27 @@
 import React from 'react';
 
+export interface DestinationCardProps {
+  image: string;
+  title: string;
+  location: string;
+  price: string;
+  rating: number;
+  duration: string;
+  description: string;
+}
+
 /**
  * DestinationCard - A reusable card displaying a travel destination.
- * Props: image, title, location, price, rating, duration, description
  */
-function DestinationCard({ image, title, location, price, rating, duration, description }) {
+const DestinationCard: React.FC<DestinationCardProps> = ({
+  image,
+  title,
+  location,
+  price,
+  rating,
+  duration,
+  description
+}) => {
   return (
     <div className="destination-card">
       <div className="destination-card-image">
@@ -28,6 +45,6 @@ function DestinationCard({ image, title, location, price, rating, duration, desc
       </div>
     </div>
   );
-}
+};
 
 export default DestinationCard;

@@ -3,9 +3,8 @@ import Button from './Button';
 
 /**
  * Newsletter - A call-to-action section for email subscriptions.
- * No props - self-contained component using the Button reusable component.
  */
-function Newsletter() {
+const Newsletter: React.FC = () => {
   return (
     <section className="newsletter">
       <div className="container">
@@ -27,6 +26,6 @@ function Newsletter() {
       </div>
     </section>
   );
-}
+};
 
 export default Newsletter;

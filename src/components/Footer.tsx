@@ -1,11 +1,16 @@
 import React from 'react';
 import { footerLinks } from '../data/data';
+import { FooterLink } from '../types';
+
+export interface FooterColumnProps {
+  title: string;
+  links: FooterLink[];
+}
 
 /**
  * FooterColumn - A reusable footer column that renders a list of links.
- * Props: title, links (array of { label, href })
  */
-function FooterColumn({ title, links }) {
+const FooterColumn: React.FC<FooterColumnProps> = ({ title, links }) => {
   return (
     <div className="footer-col">
       <h4>{title}</h4>
@@ -14,13 +19,12 @@ function FooterColumn({ title, links }) {
       ))}
     </div>
   );
-}
+};
 
 /**
  * Footer - The main website footer with brand info, link columns, and social icons.
- * Uses footerLinks data with prop-drilled link arrays passed to FooterColumn.
  */
-function Footer() {
+const Footer: React.FC = () => {
   return (
     <footer className="footer" id="contact">
       <div className="container">
@@ -50,6 +54,6 @@ function Footer() {
       </div>
     </footer>
   );
-}
+};
 
 export default Footer;

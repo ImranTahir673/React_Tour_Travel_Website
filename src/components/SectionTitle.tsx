@@ -1,10 +1,15 @@
 import React from 'react';
 
+export interface SectionTitleProps {
+  badge?: string;
+  title: string;
+  subtitle?: string;
+}
+
 /**
  * SectionTitle - A reusable section heading with optional badge, title, and subtitle.
- * Props: badge, title, subtitle
  */
-function SectionTitle({ badge, title, subtitle }) {
+const SectionTitle: React.FC<SectionTitleProps> = ({ badge, title, subtitle }) => {
   return (
     <div className="section-title">
       {badge && <span className="badge">{badge}</span>}
@@ -12,6 +17,6 @@ function SectionTitle({ badge, title, subtitle }) {
       {subtitle && <p>{subtitle}</p>}
     </div>
   );
-}
+};
 
 export default SectionTitle;

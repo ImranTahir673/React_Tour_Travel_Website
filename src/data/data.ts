@@ -1,4 +1,6 @@
-export const services = [
+import { ServiceItem, Destination, Testimonial, FooterLinks } from '../types';
+
+export const services: ServiceItem[] = [
   {
     id: 1,
     icon: '🗺️',
@@ -25,7 +27,7 @@ export const services = [
   }
 ];
 
-export const destinations = [
+export const destinations: Destination[] = [
   {
     id: 1,
     image: '/images/santorini.jpg',
@@ -68,7 +70,7 @@ export const destinations = [
   }
 ];
 
-export const testimonials = [
+export const testimonials: Testimonial[] = [
   {
     id: 1,
     name: 'Sarah Johnson',
@@ -95,7 +97,7 @@ export const testimonials = [
   }
 ];
 
-export const footerLinks = {
+export const footerLinks: FooterLinks = {
   company: [
     { label: 'About Us', href: '#' },
     { label: 'Careers', href: '#' },

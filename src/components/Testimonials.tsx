@@ -1,13 +1,17 @@
 import React from 'react';
 import SectionTitle from './SectionTitle';
 import TestimonialCard from './TestimonialCard';
+import { Testimonial } from '../types';
+
+export interface TestimonialsProps {
+  testimonials: Testimonial[];
+}
 
 /**
  * Testimonials - Section displaying customer reviews.
- * Props: testimonials (array of testimonial objects)
  * Demonstrates prop drilling: App -> Testimonials -> TestimonialCard
  */
-function Testimonials({ testimonials }) {
+const Testimonials: React.FC<TestimonialsProps> = ({ testimonials }) => {
   return (
     <section className="testimonials" id="testimonials">
       <div className="container">
@@ -31,6 +35,6 @@ function Testimonials({ testimonials }) {
       </div>
     </section>
   );
-}
+};
 
 export default Testimonials;

@@ -2,25 +2,24 @@ import React, { useState, useEffect } from 'react';
 
 /**
  * Navbar - Responsive navigation bar with scroll effects and hamburger menu.
- * No props needed - self-contained component.
  */
-function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
+const Navbar: React.FC = () => {
+  const [scrolled, setScrolled] = useState<boolean>(false);
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
 
   useEffect(() => {
-    const handleScroll = () => {
+    const handleScroll = (): void => {
       setScrolled(window.scrollY > 50);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const toggleMenu = () => {
+  const toggleMenu = (): void => {
     setMenuOpen((prev) => !prev);
   };
 
-  const closeMenu = () => {
+  const closeMenu = (): void => {
     setMenuOpen(false);
   };
 
@@ -51,6 +50,6 @@ function Navbar() {
       </div>
     </nav>
   );
-}
+};
 
 export default Navbar;

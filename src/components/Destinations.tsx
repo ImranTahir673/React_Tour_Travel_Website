@@ -1,13 +1,17 @@
 import React from 'react';
 import SectionTitle from './SectionTitle';
 import DestinationCard from './DestinationCard';
+import { Destination } from '../types';
+
+export interface DestinationsProps {
+  destinations: Destination[];
+}
 
 /**
  * Destinations - Section displaying popular travel destinations.
- * Props: destinations (array of destination objects)
  * Demonstrates prop drilling: App -> Destinations -> DestinationCard
  */
-function Destinations({ destinations }) {
+const Destinations: React.FC<DestinationsProps> = ({ destinations }) => {
   return (
     <section className="destinations" id="destinations">
       <div className="container">
@@ -33,6 +37,6 @@ function Destinations({ destinations }) {
       </div>
     </section>
   );
-}
+};
 
 export default Destinations;

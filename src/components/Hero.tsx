@@ -3,9 +3,8 @@ import Button from './Button';
 
 /**
  * Hero - The main hero/banner section of the website.
- * Props: none - uses static content with Button component
  */
-function Hero() {
+const Hero: React.FC = () => {
   return (
     <section className="hero" id="home">
       <div className="hero-bg">
@@ -45,6 +44,6 @@ function Hero() {
       </div>
     </section>
   );
-}
+};
 
 export default Hero;
